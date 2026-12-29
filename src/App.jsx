@@ -21,19 +21,13 @@ export default function App() {
             className="nav-link"
             onClick={() => setActivePage("home")}
           >
-            Home
-          </button>
-          <button
-            className="btn-outline"
-            onClick={() => setActivePage("login")}
-          >
-            Health Worker Login
+            🏠 Home
           </button>
           <button
             className="btn-primary"
             onClick={() => setActivePage("register")}
           >
-            Register as Volunteer Nurse
+            Register as Volunteer
           </button>
         </nav>
       </header>
@@ -58,7 +52,7 @@ export default function App() {
                   className="btn-primary btn-large"
                   onClick={() => setActivePage("register")}
                 >
-                  Register as a Volunteer Doctor
+                  Register as an User
                 </button>
                 <button
                   className="btn-outline btn-large"
